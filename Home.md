@@ -1,0 +1,1 @@
+Selamat datang di Wiki untuk Open Game Project ASE Lab. Disini, kalian bisa menemukan informasi yang bisa kalian gunakan untuk berkontribusi. Jika kalian memiliki ide untuk apa yang bisa ditambahkan pada Wiki ini, maka kalian bisa Open Issues dan berikan saran kalian, atau bisa dengan mengkontak handler dari project. Terima Kasih😊.
