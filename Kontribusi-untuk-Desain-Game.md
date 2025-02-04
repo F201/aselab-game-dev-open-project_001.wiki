@@ -1,0 +1,1 @@
+Page ini akan membahas bagaimana cara kontribusi untuk desain game
