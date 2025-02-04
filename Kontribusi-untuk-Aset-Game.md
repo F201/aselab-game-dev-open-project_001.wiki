@@ -1,0 +1,1 @@
+Page ini akan membahas terkait kontribusi untuk aset game
