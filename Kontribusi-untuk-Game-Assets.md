@@ -10,11 +10,9 @@ Kami menerima berbagai bentuk aset yang bisa digunakan pada game. Sebagai contoh
 
 ## 1. Pilihlah quest yang ingin kalian kerjakan
 
-Buka [Quest Board](https://github.com/orgs/F201/projects/9) atau [issues](https://github.com/F201/aselab-game-dev-open-project_001/issues), kemudian buka quest yang ingin kalian kerjakan dan baca detail dari quest.
+Buka [Quest Board](https://github.com/orgs/F201/projects/9) atau [issues](https://github.com/F201/aselab-game-dev-open-project_001/issues), kemudian buka quest yang ingin kalian kerjakan dan baca detail dari quest. Untuk memulai, kalian bisa memberikan komentar pada quest bahwa kalian akan mengambil quest ini, sekaligus jika memiliki pertanyaan bisa ditanyakan kapan saja di komentar quest. Namun, bagi kalian yang merupakan member ASE Lab dan sudah join ke Discord ASE Lab, seperti yang kalian ketahui terdapat channel resepsionis. Kalian bisa melakukannya disana selain dari melalui komen.
 
 ![quest board](https://github.com/user-attachments/assets/19d9bf2b-f90f-4798-a9ea-77a2c6da7a1a)
-
-Untuk memulai, kalian bisa memberikan komentar pada quest bahwa kalian akan mengambil quest ini, sekaligus jika memiliki pertanyaan bisa ditanyakan kapan saja di komentar quest. Namun, bagi kalian yang merupakan member ASE Lab dan sudah join ke Discord ASE Lab, seperti yang kalian ketahui terdapat channel resepsionis. Kalian bisa melakukannya disana selain dari melalui komen.
 
 ![mengambil quest asset](https://github.com/user-attachments/assets/7cd74861-1723-415f-8ebf-691b14da1bde)
 
