@@ -24,7 +24,7 @@ Tutorial ini akan menggunakan GitHub Dekstop, yang bisa kalian download [di sini
 
 **Jika kalian belum pernah kontribusi, silahkan mulai dari [step 1](https://github.com/F201/aselab-game-dev-open-project_001/wiki/Kontribusi-untuk-Game-Program#1-pilihlah-quest-yang-ingin-kalian-kerjakan)**
 
-**Jika sudah pernah kontribusi/fork project ini, silahkan mulai dari [step 2.5](https://github.com/F201/aselab-game-dev-open-project_001/wiki/Kontribusi-untuk-Game-Program#25-sudah-pernah-fork-repository-dan-ingin-kembali-kontribusi)**
+**Jika sudah pernah kontribusi/fork project ini, silahkan mulai dari [step 3.5](https://github.com/F201/aselab-game-dev-open-project_001/wiki/Kontribusi-untuk-Game-Program#35-sudah-pernah-fork-repository-dan-ingin-kembali-kontribusi)**
 
 ## 1. Pilihlah Quest yang ingin kalian kerjakan
 
