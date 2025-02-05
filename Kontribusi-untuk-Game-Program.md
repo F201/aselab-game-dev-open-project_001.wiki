@@ -22,6 +22,9 @@ Godot Engine sangatlah ringan dan beginner friendly. Jika kalian masih belajar d
 # Cara kontribusi
 Tutorial ini akan menggunakan GitHub Dekstop, yang bisa kalian download [di sini](https://desktop.github.com/download/). Jika kalian menggunakan metode lain seperti Git saja, silahkan ikuti cara yang serupa.
 
+**Jika kalian belum pernah kontribusi, silahkan mulai dari step 1**
+**Jika sudah pernah kontribusi/fork project ini, silahkan mulai dari step 00**
+
 ## 1. Pilihlah Quest yang ingin kalian kerjakan
 
 Buka [Quest Board](https://github.com/orgs/F201/projects/9) atau [issues](https://github.com/F201/aselab-game-dev-open-project_001/issues). Buka quest yang ingin kalian kerjakan dan baca detail dari quest. Kalian bisa melihat jenis quest yang dibuka untuk program game, seperti task, membuat fitur baru, atau perbaikan bug.
@@ -30,7 +33,7 @@ Buka [Quest Board](https://github.com/orgs/F201/projects/9) atau [issues](https:
 
 ## 2. Fork repository ini
 
-Buka [halaman code](https://github.com/F201/aselab-game-dev-open-project_001) dan klik tombol fork yang ada pada kanan atas. Nama repository tidak perlu diganti, kalian bisa langsung klik tombol fork dan fork dari repository akan masuk ke akun kalian.
+Kita akan menggunakan fork untuk melakukan kontribusi, karena kalian akan bebas untuk berkontribusi di repository kalian sendiri tanpa terhubung dengan repository utama. Buka [halaman code](https://github.com/F201/aselab-game-dev-open-project_001) dan klik tombol fork yang ada pada kanan atas. Nama repository tidak perlu diganti, kalian bisa langsung klik tombol fork dan fork dari repository akan masuk ke akun kalian.
 
 ![tombol fork](https://github.com/user-attachments/assets/fc56eab3-3282-4f5b-bd1b-25899fcd8149)
 
@@ -38,9 +41,16 @@ Buka [halaman code](https://github.com/F201/aselab-game-dev-open-project_001) da
 
 ## 3. Masukkan repository ke local
 
-Disini kalian akan memasukkan repository hasil dari fork ke local untuk kalian melakukan kontribusi. Di part ini dan selanjutnya, tutorial ini akan menggunakan [GitHub Dekstop](https://desktop.github.com/download/).
-
+Disini kalian akan memasukkan repository hasil dari fork ke local untuk kalian melakukan kontribusi. Di part ini dan selanjutnya, tutorial ini akan menggunakan [GitHub Dekstop](https://desktop.github.com/download/). Kalian bisa copy HTTPS dan cantumkan ke GitHub Dekstop atau dengan langsung membuka GitHub Dekstop. Pilih folder tempat kalian menyimpan file project, dan klik "clone". Pilih "to contribute to the parent project", karena hasil kontribusi kalian akan dimasukkan kembali ke repository utama. Setelah itu, project pun selesai dimasukkan ke device kalian.
 
 ![clone](https://github.com/user-attachments/assets/2551d559-a655-4da1-8fba-1d192ec57f16)
+
+![clone repo](https://github.com/user-attachments/assets/6ce022d8-41d2-4d39-b74f-73ba3430947a)
+
+![contribute to parent](https://github.com/user-attachments/assets/ca6bb4a1-630e-46c4-bd5f-2e5e5bfc8ddf)
+
+## 4. Lakukan kontribusi kalian
+
+Setelah 
 
 
