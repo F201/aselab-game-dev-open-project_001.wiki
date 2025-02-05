@@ -24,7 +24,7 @@ Tutorial ini akan menggunakan GitHub Dekstop, yang bisa kalian download [di sini
 
 **Jika kalian belum pernah kontribusi, silahkan mulai dari [step 1](https://github.com/F201/aselab-game-dev-open-project_001/wiki/Kontribusi-untuk-Game-Program#1-pilihlah-quest-yang-ingin-kalian-kerjakan)**
 
-**Jika sudah pernah kontribusi/fork project ini, silahkan mulai dari [step 2.5]()**
+**Jika sudah pernah kontribusi/fork project ini, silahkan mulai dari [step 2.5](https://github.com/F201/aselab-game-dev-open-project_001/wiki/Kontribusi-untuk-Game-Program#25-sudah-pernah-fork-repository-dan-ingin-kembali-kontribusi)**
 
 ## 1. Pilihlah Quest yang ingin kalian kerjakan
 
@@ -40,10 +40,6 @@ Kita akan menggunakan fork untuk melakukan kontribusi, karena kalian akan bebas 
 
 ![fork](https://github.com/user-attachments/assets/f6767f4a-f2a5-42e3-b12a-695f9654b279)
 
-## 2.5. Sudah pernah fork repository dan ingin kembali kontribusi
-
-Kami berterima kasih atas kontribusi kalian, dan kalian masih ingin ikut andil dalam project ini. Sebelumnya kalian sudah pernah fork repository ini ke GitHub pribadi kalian, namun harus mengambil perbaharuan terbaru yang ada pada repository utama.
-
 ## 3. Masukkan repository ke local
 
 Disini kalian akan memasukkan repository hasil dari fork ke local untuk kalian melakukan kontribusi. Di part ini dan selanjutnya, tutorial ini akan menggunakan [GitHub Dekstop](https://desktop.github.com/download/). Kalian bisa copy HTTPS dan cantumkan ke GitHub Dekstop atau dengan langsung membuka GitHub Dekstop. Pilih folder tempat kalian menyimpan file project, dan klik "clone". Pilih "to contribute to the parent project", karena hasil kontribusi kalian akan dimasukkan kembali ke repository utama. Setelah itu, project pun selesai dimasukkan ke device kalian.
@@ -53,6 +49,16 @@ Disini kalian akan memasukkan repository hasil dari fork ke local untuk kalian m
 ![clone repo](https://github.com/user-attachments/assets/6ce022d8-41d2-4d39-b74f-73ba3430947a)
 
 ![contribute to parent](https://github.com/user-attachments/assets/ca6bb4a1-630e-46c4-bd5f-2e5e5bfc8ddf)
+
+## 3.5. Sudah pernah fork repository dan ingin kembali kontribusi
+
+Kami berterima kasih atas kontribusi kalian, dan kalian masih ingin ikut andil dalam project ini. Sebelumnya kalian sudah pernah fork repository ini ke GitHub pribadi kalian dan sudah clone di local device kalian, namun harus mengambil perbaharuan terbaru yang ada pada repository utama. Pada halaman code dari repository fork kalian, klik "Sync fork". Kalian bisa klik "Compare" untuk memeriksa perbedaan fork kalian dengan repository utama saat ini. Jika sudah siap, maka klik "Update branch". Dengan itu, branch main fork kalian akan sama dengan yang ada pada repository utama.
+
+Buka GitHub Dekstop kalian, di kanan atas pilih branch main dan klik "Fetch origin". Jika terdapat perubahan pada branch main pada repository utama, maka akan muncul tombol "Pull origin". Klik tombol tersebut dan branch main baru kalian akan masuk ke local device kalian. Dari sana, kalian bisa membuat branch baru untuk kontribusi.
+
+![sync](https://github.com/user-attachments/assets/0c3ed0b8-b2e2-49e8-aef2-c87b95043026)
+
+![pull origin](https://github.com/user-attachments/assets/b5d4f5a5-1c70-48e5-bfff-e9ab22b73188)
 
 ## 4. Lakukan kontribusi kalian
 
