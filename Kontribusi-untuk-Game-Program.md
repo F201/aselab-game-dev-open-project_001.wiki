@@ -22,8 +22,9 @@ Godot Engine sangatlah ringan dan beginner friendly. Jika kalian masih belajar d
 # Cara kontribusi
 Tutorial ini akan menggunakan GitHub Dekstop, yang bisa kalian download [di sini](https://desktop.github.com/download/). Jika kalian menggunakan metode lain seperti Git saja, silahkan ikuti cara yang serupa.
 
-**Jika kalian belum pernah kontribusi, silahkan mulai dari step 1**
-**Jika sudah pernah kontribusi/fork project ini, silahkan mulai dari step 00**
+**Jika kalian belum pernah kontribusi, silahkan mulai dari [step 1](https://github.com/F201/aselab-game-dev-open-project_001/wiki/Kontribusi-untuk-Game-Program#1-pilihlah-quest-yang-ingin-kalian-kerjakan)**
+
+**Jika sudah pernah kontribusi/fork project ini, silahkan mulai dari [step 2.5]()**
 
 ## 1. Pilihlah Quest yang ingin kalian kerjakan
 
@@ -39,6 +40,10 @@ Kita akan menggunakan fork untuk melakukan kontribusi, karena kalian akan bebas 
 
 ![fork](https://github.com/user-attachments/assets/f6767f4a-f2a5-42e3-b12a-695f9654b279)
 
+## 2.5. Sudah pernah fork repository dan ingin kembali kontribusi
+
+Kami berterima kasih atas kontribusi kalian, dan kalian masih ingin ikut andil dalam project ini. Sebelumnya kalian sudah pernah fork repository ini ke GitHub pribadi kalian, namun harus mengambil perbaharuan terbaru yang ada pada repository utama.
+
 ## 3. Masukkan repository ke local
 
 Disini kalian akan memasukkan repository hasil dari fork ke local untuk kalian melakukan kontribusi. Di part ini dan selanjutnya, tutorial ini akan menggunakan [GitHub Dekstop](https://desktop.github.com/download/). Kalian bisa copy HTTPS dan cantumkan ke GitHub Dekstop atau dengan langsung membuka GitHub Dekstop. Pilih folder tempat kalian menyimpan file project, dan klik "clone". Pilih "to contribute to the parent project", karena hasil kontribusi kalian akan dimasukkan kembali ke repository utama. Setelah itu, project pun selesai dimasukkan ke device kalian.
@@ -51,6 +56,44 @@ Disini kalian akan memasukkan repository hasil dari fork ke local untuk kalian m
 
 ## 4. Lakukan kontribusi kalian
 
-Setelah 
+Karena sudah meng-clone fork repository di local device kalian, kalian bebas untuk mengeksplorasi dan berkontribusi pada project. Sebelum kalian mulai, kami menyarankan untuk membuat branch, karena sangat bermanfaat untuk mengerjakan beberapa fitur terpisah. Jangan lupa untuk publish branch kalian ke repository.
+
+[Kalian bisa menggunakan naming convention ini untuk branch.](https://www.geeksforgeeks.org/how-to-naming-conventions-for-git-branches/)
+
+![branch naming convention](https://github.com/user-attachments/assets/9c0f0563-9c27-4342-a516-7e90c33ff944)
+
+![for submit](https://github.com/user-attachments/assets/bcc93050-05e0-4bcc-9830-22ab8b9f13c1)
+
+Buka Godot Engine kalian dan open godot project yang ada pada folder repository kalian. Lakukan kontribusi kalian, seperti menulis script atau menyusun aset di scene, dan perubahan kalian akan langsung tercatat di GitHub Dekstop. Contoh: membuat folder baru dan menambahkan scene "test" di dalamnya. Kalian bebas untuk menambahkan folder jika dirasa perlu atau belum ada folder yang sesuai, seperti folder untuk modul dungeon, modul monster, modul scenes, dan lain sebagainya. Berikan pesan commit yang singkat dan mudah dipahami, serta deskripsi jika perlu. Jika sudah, klik "commit to {nama branch}", kemudian klik 
+
+![open project](https://github.com/user-attachments/assets/cd061a09-cf4c-4a04-9297-afeb8c9841e2)
+
+![test](https://github.com/user-attachments/assets/514546a7-684b-494c-a59c-e0cb2e685ca0)
+
+![github desktop commit](https://github.com/user-attachments/assets/7fd7f5fa-f4b4-4abe-980c-eac64076d898)
+
+![push origin](https://github.com/user-attachments/assets/5f7dbdac-640e-4b5c-8e67-b52321090e72)
+
+## 5. Lakukan pull request
+
+Kalau kalian sudah selesai melakukan kontribusi dan ingin men-submitnya, maka lakukan pull request ke repository utama. Kalian bisa melakukan ini di website GitHub langsung atau melalui GitHub Dekstop. Pada GitHub Dekstop, buka "Branch", dan klik "Create Pull Request". Website GitHub akan terbuka dan siap melakukan pull request.
+
+![github dekstop pull request](https://github.com/user-attachments/assets/a86ba0d8-ab5c-49b8-a615-f3ca1cbcb6eb)
+
+Pastikan beberapa hal ini sebelum kalian melakukan pull request:
+* Merah: pastikan branch yang kalian pilih sudah benar (pada tutorial ini branch fitur tidak merge ke main, sehingga yang dipilih adalah branch fitur)
+* Kuning: pastikan tujuan pull request sudah benar ke F201 dan menuju main, jika tidak muncul maka klik "compare across forks".
+* Hijau: pastikan message kalian sudah jelas dan mudah dimengerti, kalian juga bisa menambahkan tag quest/issue mana yang berkaitan dengan pull request ini, kalian bisa mengikuti [cara menghubungkan pull request dengan issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)
+
+![pull request submit](https://github.com/user-attachments/assets/ed327e12-4497-47e6-a90f-6e84f2b09f84)
+
+## 6. Selesai
+
+Submit dari kalian akan masuk ke [pull requests](https://github.com/F201/aselab-game-dev-open-project_001/pulls) dan siap untuk direview oleh tim. Berikan kami waktu untuk memperiksa pekerjaanmu dan merge ke repository utama. Terima kasih banyak atas kontribusinya dan semoga kalian dapat terus bersama dengan kami.
+
+
+
+
+
 
 
