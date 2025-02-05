@@ -28,7 +28,7 @@ Tutorial ini akan menggunakan GitHub Dekstop, yang bisa kalian download [di sini
 
 ## 1. Pilihlah Quest yang ingin kalian kerjakan
 
-Buka [Quest Board](https://github.com/orgs/F201/projects/9) atau [issues](https://github.com/F201/aselab-game-dev-open-project_001/issues). Buka quest yang ingin kalian kerjakan dan baca detail dari quest. Kalian bisa melihat jenis quest yang dibuka untuk program game, seperti task, membuat fitur baru, atau perbaikan bug.
+Buka [Quest Board](https://github.com/orgs/F201/projects/9) atau [issues](https://github.com/F201/aselab-game-dev-open-project_001/issues). Buka quest yang ingin kalian kerjakan dan baca detail dari quest. Kalian bisa melihat jenis quest yang dibuka untuk program game, seperti task, membuat fitur baru, atau perbaikan bug. Untuk memulai, kalian bisa memberikan komentar pada quest bahwa kalian akan mengambil quest ini, sekaligus jika memiliki pertanyaan bisa ditanyakan kapan saja di komentar quest. Namun, bagi kalian yang merupakan member ASE Lab dan sudah join ke Discord ASE Lab, seperti yang kalian ketahui terdapat channel resepsionis. Kalian bisa melakukannya disana selain dari melalui komen.
 
 ![Quest Board](https://github.com/user-attachments/assets/e3c48c65-7e22-4c21-85e4-10ea02cf55e9)
 
