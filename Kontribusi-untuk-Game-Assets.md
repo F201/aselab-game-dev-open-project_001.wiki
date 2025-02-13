@@ -24,6 +24,16 @@ Buka [halaman code](https://github.com/F201/aselab-game-dev-open-project_001) da
 
 ![fork repo](https://github.com/user-attachments/assets/4c2da3a0-b46c-4c0f-b7bf-efe3d8e2f265)
 
+## 2.5. Sudah pernah fork repository dan ingin kembali kontribusi
+
+Kami berterima kasih atas kontribusi kalian, dan kalian masih ingin ikut andil dalam project ini. Sebelumnya kalian sudah pernah fork repository ini ke GitHub pribadi kalian dan sudah clone di local device kalian, namun harus mengambil perbaharuan terbaru yang ada pada repository utama. Pada halaman code dari repository fork kalian, klik "Sync fork". Kalian bisa klik "Compare" untuk memeriksa perbedaan fork kalian dengan repository utama saat ini. Jika sudah siap, maka klik "Update branch". Dengan itu, branch main fork kalian akan sama dengan yang ada pada repository utama.
+
+Buka GitHub Dekstop kalian, di kanan atas pilih branch main dan klik "Fetch origin". Jika terdapat perubahan pada branch main pada repository utama, maka akan muncul tombol "Pull origin". Klik tombol tersebut dan branch main baru kalian akan masuk ke local device kalian. Dari sana, kalian bisa membuat branch baru untuk kontribusi.
+
+![sync](https://github.com/user-attachments/assets/0c3ed0b8-b2e2-49e8-aef2-c87b95043026)
+
+![pull origin](https://github.com/user-attachments/assets/b5d4f5a5-1c70-48e5-bfff-e9ab22b73188)
+
 ## 3. Upload aset kalian
 
 Disini kalian akan mengunggah aset kalian ke repository pribadi kalian sebelum ke repository utama. Buka file bernama ".assets_submit" yang ada pada fork repository kalian, dan tambahkan file aset ke dalamnya. Perhatikan langkah **terpenting**.
